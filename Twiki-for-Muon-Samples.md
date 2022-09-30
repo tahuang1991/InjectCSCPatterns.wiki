@@ -1,6 +1,9 @@
 Welcome to the InjectCSCPatterns wiki!
 
-This page is used to document some important samples we need to use
+This page is used to document some important samples we need to use. In general, the RelVal samples
+are produced for each pre CMSSW version and the data files are stored in /eos/cms/store/relval/ on lxplus
+
+For example, the RelVal samples for CMSSW_12_5_0_pre4 is under /eos/cms/store/relval/CMSSW_12_5_0_pre4 on lxplus
 
 ## RelVal samples 
 | Sample short name  | data path |
